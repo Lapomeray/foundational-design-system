@@ -1,0 +1,23 @@
+{
+  "borderRadius": {
+    "none": "0px",
+    "sm": "6px",
+    "md": "8px",
+    "lg": "12px",
+    "xl": "16px",
+    "2xl": "24px",
+    "full": "9999px"
+  },
+  "component": {
+    "button": "9999px",
+    "buttonSquare": "8px",
+    "input": "16px",
+    "inputSearch": "24px",
+    "card": "8px",
+    "cardLarge": "12px",
+    "modal": "12px",
+    "badge": "6px",
+    "avatar": "50%",
+    "avatarSquare": "8px"
+  }
+}
